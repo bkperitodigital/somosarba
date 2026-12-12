@@ -42,13 +42,134 @@ header {
   width: 100%;
   height: auto;
 }
+/* POST-ITS INTERACTIVOS ARBA */
+
+.postits-section {
+  padding: 0;
+  margin: 0;
+  background: #ff36a0;
+}
+
+.postits-arba {
+  position: relative;
+  width: 100%;
+}
+
+.postits-arba img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.postit-link {
+  position: absolute;
+  display: block;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background .25s, box-shadow .25s;
+}
+
+.postit-link:hover,
+.postit-link:focus-visible {
+  background: rgba(255,255,255,.15);
+  box-shadow: 0 0 20px rgba(255,255,255,.8);
+  outline: 2px solid white;
+}
+
+/* UBICACION DE LOS POST-ITS */
+
+.postit-escuelas {
+  left: 53%;
+  top: 15%;
+  width: 14%;
+  height: 28%;
+}
+
+.postit-esteticas {
+  left: 67%;
+  top: 17%;
+  width: 14%;
+  height: 28%;
+}
+
+.postit-tiendas {
+  left: 81%;
+  top: 18%;
+  width: 15%;
+  height: 28%;
+}
+
+.postit-inmuebles {
+  left: 55%;
+  top: 45%;
+  width: 14%;
+  height: 25%;
+}
+
+.postit-restaurantes {
+  left: 69%;
+  top: 45%;
+  width: 13%;
+  height: 26%;
+}
+
+.postit-gimnasios {
+  left: 82%;
+  top: 45%;
+  width: 14%;
+  height: 26%;
+}
+
+.postit-explorar {
+  left: 24%;
+  top: 74%;
+  width: 26%;
+  height: 7%;
+}
+
+/* NAVEGACION PARA CELULARES */
+
+.postits-mobile {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .postits-mobile {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 20px;
+  }
+
+  .postits-mobile a {
+    padding: 18px 10px;
+    background: #d9f65b;
+    color: #141414;
+    border: 2px solid #141414;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .postits-mobile a:nth-child(2n) {
+    background: #bda4ff;
+  }
+}
+
+/* DESTINOS DE NAVEGACION */
+
+.rubro-arba {
+  padding: 60px 6%;
+  border-bottom: 2px solid #141414;
+  scroll-margin-top: 30px;
+}
 </style></head><body><header><a class="logo" href="#inicio">arba. <small>DIGITAL</small></a><nav aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#nosotros">Somos ARBA</a></nav></header><div class="brand-cover">
   <img
     src="./arba-hero.webp"
     alt="Somos ARBA — Estudio creativo digital"
     fetchpriority="high"
   >
-</div><main id="inicio"><div class="hero"><div><div class="eyebrow">Estudio creativo digital · México</div><h1>Tu web.<br>Tu <em>esencia.</em><br>Sin límites.</h1><p>Diseño, creatividad y tecnología para negocios que quieren destacar.</p><a class="cta" href="#proyectos">Explora nuestro trabajo ↗</a></div><div class="collage" aria-hidden="true"><div class="tile one">MAKE<br>IT<br>DIFFERENT.</div><div class="tile two">&lt;idea&gt;<br> creatividad<br>&lt;/idea&gt;</div><div class="tile three">✳ Diseñamos diferente.</div><div class="star">✳</div></div></div><div class="strip" aria-hidden="true"><span>DISEÑO ✳ CREATIVIDAD ✳ TECNOLOGÍA ✳ SOMOS ARBA ✳ DISEÑO ✳ CREATIVIDAD ✳ TECNOLOGÍA ✳ SOMOS ARBA ✳ </span></div><section id="servicios" class="reveal"><div class="eyebrow">01 / Lo que hacemos</div><h2>Ideas que toman forma.</h2><div class="cards"><article class="card pink"><span>01 ↗</span><h3>Diseño web</h3><p>Una identidad digital que refleje la personalidad de tu negocio.</p></article><article class="card lime"><span>02 ↗</span><h3>Desarrollo web</h3><p>Sitios adaptables, rápidos y con interacciones que aportan valor.</p></article><article class="card lav"><span>03 ↗</span><h3>Presencia digital</h3><p>Una base clara para que tus clientes puedan encontrarte y conocerte.</p></article></div></section><section id="proyectos" class="dark reveal"><div class="eyebrow">02 / Portafolio</div><h2>Distintas ideas.<br>Un mismo sello.</h2><div class="project"><div class="mock"><small>REFERENCIA CONCEPTUAL · CPD</small><strong>Consultoría<br>Pericial Digital</strong><small>INFORMÁTICA FORENSE</small></div><div><div class="eyebrow">Proyecto real · Identidad corporativa</div><h3>Consultoría Pericial Digital</h3><p>Una presencia digital profesional con una estética distinta a la nuestra.</p><a class="cta" href="https://cpdforense.com/" target="_blank" rel="noopener noreferrer">Visitar sitio ↗</a></div></div></section><section id="nosotros" class="orange reveal"><div class="eyebrow">03 / Nuestra esencia</div><h2>Somos un collage.<br>Somos ARBA.</h2><p>Creemos en la mezcla de ideas, colores y tecnología. Cada negocio tiene su propia historia y merece una web que la cuente.</p><p><strong>Estamos construyendo nuestra nueva presencia digital.</strong> Próximamente encontrarás aquí más proyectos y canales de contacto.</p></section></main><footer><strong>somos arba. digital</strong><span>Versión de desarrollo · México</span><a href="#inicio">Volver arriba ↑</a></footer><div class="brand-footer">
+</div><main id="inicio"><div class="postits-arba">   <img src="./arba-postits.webp" alt="Tu web. Tu esencia. Sin límites.">   <a class="postit escuelas" href="#escuelas" aria-label="Escuelas"></a>   <a class="postit esteticas" href="#esteticas" aria-label="Estéticas y salones"></a>   <a class="postit tiendas" href="#tiendas" aria-label="Tiendas online"></a>   <a class="postit inmobiliarias" href="#inmobiliarias" aria-label="Bienes raíces"></a>   <a class="postit restaurantes" href="#restaurantes" aria-label="Restaurantes y cafés"></a>   <a class="postit gimnasios" href="#gimnasios" aria-label="Gimnasios y más"></a> </div><div class="strip" aria-hidden="true"><span>DISEÑO ✳ CREATIVIDAD ✳ TECNOLOGÍA ✳ SOMOS ARBA ✳ DISEÑO ✳ CREATIVIDAD ✳ TECNOLOGÍA ✳ SOMOS ARBA ✳ </span></div><section id="servicios" class="reveal"><div class="eyebrow">01 / Lo que hacemos</div><h2>Ideas que toman forma.</h2><div class="cards"><article class="card pink"><span>01 ↗</span><h3>Diseño web</h3><p>Una identidad digital que refleje la personalidad de tu negocio.</p></article><article class="card lime"><span>02 ↗</span><h3>Desarrollo web</h3><p>Sitios adaptables, rápidos y con interacciones que aportan valor.</p></article><article class="card lav"><span>03 ↗</span><h3>Presencia digital</h3><p>Una base clara para que tus clientes puedan encontrarte y conocerte.</p></article></div></section><section id="escuelas" class="rubro-arba" style="background:#d9f65b">   <div class="eyebrow">01 / Educación</div>   <h2>Escuelas.</h2>   <p>Diseñamos espacios digitales para instituciones que inspiran, enseñan y transforman.</p> </section>  <section id="esteticas" class="rubro-arba" style="background:#ff499d">   <div class="eyebrow">02 / Belleza y bienestar</div>   <h2>Estéticas y salones.</h2>   <p>Tu talento merece una presencia digital con personalidad y estilo.</p> </section>  <section id="tiendas" class="rubro-arba" style="background:#bda4ff">   <div class="eyebrow">03 / Comercio digital</div>   <h2>Tiendas online.</h2>   <p>Transformamos tus productos en experiencias digitales de compra.</p> </section>  <section id="inmobiliarias" class="rubro-arba" style="background:#80e4fa">   <div class="eyebrow">04 / Espacios y propiedades</div>   <h2>Bienes raíces.</h2>   <p>Conectamos espacios extraordinarios con las personas que los buscan.</p> </section>  <section id="restaurantes" class="rubro-arba" style="background:#ffe052">   <div class="eyebrow">05 / Gastronomía</div>   <h2>Restaurantes y cafés.</h2>   <p>Experiencias digitales que despiertan el apetito.</p> </section>  <section id="gimnasios" class="rubro-arba" style="background:#91ead1">   <div class="eyebrow">06 / Fitness y más</div>   <h2>Gimnasios y más.</h2>   <p>Diseñamos sitios para negocios que nunca dejan de moverse.</p> </section>  <section id="proyectos" class="dark reveal"><div class="eyebrow">02 / Portafolio</div><h2>Distintas ideas.<br>Un mismo sello.</h2><div class="project"><div class="mock"><small>REFERENCIA CONCEPTUAL · CPD</small><strong>Consultoría<br>Pericial Digital</strong><small>INFORMÁTICA FORENSE</small></div><div><div class="eyebrow">Proyecto real · Identidad corporativa</div><h3>Consultoría Pericial Digital</h3><p>Una presencia digital profesional con una estética distinta a la nuestra.</p><a class="cta" href="https://cpdforense.com/" target="_blank" rel="noopener noreferrer">Visitar sitio ↗</a></div></div></section><section id="nosotros" class="orange reveal"><div class="eyebrow">03 / Nuestra esencia</div><h2>Somos un collage.<br>Somos ARBA.</h2><p>Creemos en la mezcla de ideas, colores y tecnología. Cada negocio tiene su propia historia y merece una web que la cuente.</p><p><strong>Estamos construyendo nuestra nueva presencia digital.</strong> Próximamente encontrarás aquí más proyectos y canales de contacto.</p></section></main><footer><strong>somos arba. digital</strong><span>Versión de desarrollo · México</span><a href="#inicio">Volver arriba ↑</a></footer><div class="brand-footer">
   <img
     src="./arba-footer.webp"
     alt="Somos ARBA — Diseño, creatividad y tecnología"
