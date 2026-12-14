@@ -612,11 +612,9 @@ header {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background-color: #ff499d;
-  background-image: url("./arba-marco-estetica.webp") !important;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 100% 100%;
+  background: #ff499d url("./arba-marco-estetica.webp")
+    center / 100% 100% no-repeat !important;
+  padding: 65px 13%;
 }
 
 #esteticas > * {
@@ -625,6 +623,7 @@ header {
 }
 
 #esteticas .arba-demo {
+  width: 100%;
   max-width: 960px;
   margin-left: auto;
   margin-right: auto;
@@ -634,9 +633,9 @@ header {
 
 @media (max-width: 768px) {
   #esteticas {
-    background-size: 100% auto;
-    background-position: center bottom;
-    padding-bottom: 55px;
+    background-size: 100% auto !important;
+    background-position: center bottom !important;
+    padding: 40px 6% 55px;
   }
 }
 </style></head><body><header><a class="logo" href="#inicio">arba. <small>DIGITAL</small></a><nav aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#nosotros">Somos ARBA</a></nav></header><div class="brand-cover">
