@@ -749,6 +749,43 @@ header {
     opacity: .35;
   }
 }
+/* AMBIENTE CAFETERIA ARBA */
+
+#restaurantes {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+#restaurantes > * {
+  position: relative;
+  z-index: 1;
+}
+
+#restaurantes::before {
+  content: "";
+  position: absolute;
+  top: 25px;
+  right: 7%;
+  width: 38%;
+  height: 220px;
+  opacity: .32;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 240' fill='none' stroke='%23704a25' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='rotate(-8 120 120)'%3E%3Cpath d='M45 95 H185 V125 Q185 180 115 180 Q45 180 45 125 Z M185 105 Q235 95 225 130 Q220 155 180 150 M25 190 Q115 215 205 190 M85 75 C55 50 110 45 85 15 M125 75 C95 50 150 45 125 15 M165 75 C135 50 190 45 165 15'/%3E%3C/g%3E%3Cg transform='rotate(12 350 120)'%3E%3Cpath d='M260 145 Q270 65 350 60 Q430 65 440 145 L410 175 Q390 135 350 135 Q310 135 290 175 Z M290 85 L315 140 M350 60 V135 M410 85 L385 140'/%3E%3C/g%3E%3Cg transform='rotate(-35 275 40)'%3E%3Cellipse cx='275' cy='40' rx='12' ry='20'/%3E%3Cpath d='M275 20 Q265 40 275 60'/%3E%3C/g%3E%3Cg transform='rotate(35 460 190)'%3E%3Cellipse cx='460' cy='190' rx='12' ry='20'/%3E%3Cpath d='M460 170 Q450 190 460 210'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+@media (max-width: 768px) {
+  #restaurantes::before {
+    width: 55%;
+    height: 150px;
+    top: 15px;
+    right: 3%;
+    opacity: .25;
+  }
+}
 </style></head><body><header><a class="logo" href="#inicio">arba. <small>DIGITAL</small></a><nav aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#nosotros">Somos ARBA</a></nav></header><div class="brand-cover">
   <img
     src="./arba-hero.webp"
@@ -767,7 +804,7 @@ header {
   <figcaption>
     Concepto creativo 01 / Educación — Diseño by ARBA
   </figcaption>
-</figure> </section>  <section id="esteticas" class="rubro-arba" style="background:#ff499d">   <div class="eyebrow">02 / Belleza y bienestar</div>   <h2>Estéticas y salones.</h2>   <p>Tu talento merece una presencia digital con personalidad y estilo.</p> <figure class="arba-demo">   <img     src="./arba-estetica.webp"     alt="Estética ARBA – Propuesta de diseño web para salones de belleza"     loading="lazy"     decoding="async"   >   <figcaption>     Concepto creativo 02 / Belleza y bienestar – Diseño by ARBA   </figcaption> </figure></p> </section>  <section id="tiendas" class="rubro-arba" style="background:#bda4ff">   <div class="eyebrow">03 / Comercio digital</div>   <h2>Tiendas online.</h2>   <p>Transformamos tus productos en experiencias digitales de compra.</p> <figure class="arba-demo">   <img     src="./arba-perfumeria.webp"     alt="Perfumería ARBA — Propuesta de diseño web para tiendas online"     loading="lazy"     decoding="async"   >   <figcaption>     Concepto creativo 03 / Comercio digital — Diseño by ARBA   </figcaption> </figure>  </section>  <section id="inmobiliarias" class="rubro-arba" style="background:#80e4fa">   <div class="eyebrow">04 / Espacios y propiedades</div>   <h2>Bienes raíces.</h2>   <p>Conectamos espacios extraordinarios con las personas que los buscan.</p> <figure class="arba-demo">   <img     src="./arba-inmobiliaria.webp"     alt="Inmobiliaria ARBA — Propuesta de diseño web para bienes raíces"     loading="lazy"     decoding="async"   >   <figcaption>     Concepto creativo 04 / Espacios y propiedades — Diseño by ARBA   </figcaption> </figure> </section>  <section id="restaurantes" class="rubro-arba" style="background:#ffe052">   <div class="eyebrow">05 / Gastronomía</div>   <h2>Restaurantes y cafés.</h2>   <p>Experiencias digitales que despiertan el apetito.</p> </section>  <section id="gimnasios" class="rubro-arba" style="background:#91ead1">   <div class="eyebrow">06 / Fitness y más</div>   <h2>Gimnasios y más.</h2>   <p>Diseñamos sitios para negocios que nunca dejan de moverse.</p> </section>  <section id="proyectos" class="dark reveal"><div class="eyebrow">02 / Portafolio</div><h2>Distintas ideas.<br>Un mismo sello.</h2><div class="project"><div class="mock"><small>REFERENCIA CONCEPTUAL · CPD</small><strong>Consultoría<br>Pericial Digital</strong><small>INFORMÁTICA FORENSE</small></div><div><div class="eyebrow">Proyecto real · Identidad corporativa</div><h3>Consultoría Pericial Digital</h3><p>Una presencia digital profesional con una estética distinta a la nuestra.</p><a class="cta" href="https://cpdforense.com/" target="_blank" rel="noopener noreferrer">Visitar sitio ↗</a></div></div></section><section id="nosotros" class="orange reveal"><div class="eyebrow">03 / Nuestra esencia</div><h2>Somos un collage.<br>Somos ARBA.</h2><p>Creemos en la mezcla de ideas, colores y tecnología. Cada negocio tiene su propia historia y merece una web que la cuente.</p><p><strong>Estamos construyendo nuestra nueva presencia digital.</strong> Próximamente encontrarás aquí más proyectos y canales de contacto.</p></section></main><footer><strong>somos arba. digital</strong><span>Versión de desarrollo · México</span><a href="#inicio">Volver arriba ↑</a></footer><div class="brand-footer">
+</figure> </section>  <section id="esteticas" class="rubro-arba" style="background:#ff499d">   <div class="eyebrow">02 / Belleza y bienestar</div>   <h2>Estéticas y salones.</h2>   <p>Tu talento merece una presencia digital con personalidad y estilo.</p> <figure class="arba-demo">   <img     src="./arba-estetica.webp"     alt="Estética ARBA – Propuesta de diseño web para salones de belleza"     loading="lazy"     decoding="async"   >   <figcaption>     Concepto creativo 02 / Belleza y bienestar – Diseño by ARBA   </figcaption> </figure></p> </section>  <section id="tiendas" class="rubro-arba" style="background:#bda4ff">   <div class="eyebrow">03 / Comercio digital</div>   <h2>Tiendas online.</h2>   <p>Transformamos tus productos en experiencias digitales de compra.</p> <figure class="arba-demo">   <img     src="./arba-perfumeria.webp"     alt="Perfumería ARBA — Propuesta de diseño web para tiendas online"     loading="lazy"     decoding="async"   >   <figcaption>     Concepto creativo 03 / Comercio digital — Diseño by ARBA   </figcaption> </figure>  </section>  <section id="inmobiliarias" class="rubro-arba" style="background:#80e4fa">   <div class="eyebrow">04 / Espacios y propiedades</div>   <h2>Bienes raíces.</h2>   <p>Conectamos espacios extraordinarios con las personas que los buscan.</p> <figure class="arba-demo">   <img     src="./arba-inmobiliaria.webp"     alt="Inmobiliaria ARBA — Propuesta de diseño web para bienes raíces"     loading="lazy"     decoding="async"   >   <figcaption>     Concepto creativo 04 / Espacios y propiedades — Diseño by ARBA   </figcaption> </figure> </section>  <section id="restaurantes" class="rubro-arba" style="background:#ffe052">   <div class="eyebrow">05 / Gastronomía</div>   <h2>Restaurantes y cafés.</h2>   <p>Experiencias digitales que despiertan el apetito.</p>  <figure class="arba-demo">   <img     src="./arba-cafeteria.webp"     alt="Cafetería ARBA - Propuesta de diseño web para restaurantes y cafés"     loading="lazy"     decoding="async"   >   <figcaption>     Concepto creativo 05 / Gastronomía — Diseño by ARBA   </figcaption> </figure> </section>  <section id="gimnasios" class="rubro-arba" style="background:#91ead1">   <div class="eyebrow">06 / Fitness y más</div>   <h2>Gimnasios y más.</h2>   <p>Diseñamos sitios para negocios que nunca dejan de moverse.</p> </section>  <section id="proyectos" class="dark reveal"><div class="eyebrow">02 / Portafolio</div><h2>Distintas ideas.<br>Un mismo sello.</h2><div class="project"><div class="mock"><small>REFERENCIA CONCEPTUAL · CPD</small><strong>Consultoría<br>Pericial Digital</strong><small>INFORMÁTICA FORENSE</small></div><div><div class="eyebrow">Proyecto real · Identidad corporativa</div><h3>Consultoría Pericial Digital</h3><p>Una presencia digital profesional con una estética distinta a la nuestra.</p><a class="cta" href="https://cpdforense.com/" target="_blank" rel="noopener noreferrer">Visitar sitio ↗</a></div></div></section><section id="nosotros" class="orange reveal"><div class="eyebrow">03 / Nuestra esencia</div><h2>Somos un collage.<br>Somos ARBA.</h2><p>Creemos en la mezcla de ideas, colores y tecnología. Cada negocio tiene su propia historia y merece una web que la cuente.</p><p><strong>Estamos construyendo nuestra nueva presencia digital.</strong> Próximamente encontrarás aquí más proyectos y canales de contacto.</p></section></main><footer><strong>somos arba. digital</strong><span>Versión de desarrollo · México</span><a href="#inicio">Volver arriba ↑</a></footer><div class="brand-footer">
   <img
     src="./arba-footer.webp"
     alt="Somos ARBA — Diseño, creatividad y tecnología"
