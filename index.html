@@ -857,6 +857,112 @@ header {
   margin: 0;
   border-radius: 0;
 }
+/* PORTAFOLIO REAL - CPD */
+
+#proyectos {
+  background: #151515;
+  padding-top: 65px;
+  padding-bottom: 70px;
+}
+
+#proyectos .eyebrow {
+  color: #d9fa42;
+}
+
+.cpd-punto {
+  color: #ff499d;
+}
+
+.cpd-subtitulo {
+  color: #c5c5c5;
+  margin: 20px 0 35px;
+}
+
+.cpd-galeria {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1100px;
+  margin: 35px auto;
+}
+
+.cpd-galeria img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid #394b5a;
+  box-sizing: border-box;
+  transition: transform .3s ease;
+}
+
+.cpd-principal {
+  grid-column: 1 / -1;
+}
+
+@media (hover: hover) {
+  .cpd-galeria img:hover {
+    transform: translateY(-5px);
+  }
+}
+
+.cpd-descripcion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 35px auto 0;
+}
+
+.cpd-descripcion p {
+  color: #f5f1e8;
+  margin-top: 12px;
+}
+
+.cpd-descripcion .cta {
+  flex-shrink: 0;
+}
+
+/* PORTAFOLIO EN CELULARES */
+
+@media (max-width: 768px) {
+
+  #proyectos {
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+
+  .cpd-galeria {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .cpd-galeria img {
+    border-radius: 8px;
+  }
+
+  .cpd-descripcion {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .cpd-subtitulo {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cpd-galeria img {
+    transition: none;
+  }
+
+  .cpd-galeria img:hover {
+    transform: none;
+  }
+}
 </style></head><body><header><a class="logo" href="#inicio">arba. <small>DIGITAL</small></a><nav aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#nosotros">Somos ARBA</a></nav></header><div class="brand-cover">
   <img
     src="./arba-hero.webp"
@@ -889,7 +995,7 @@ header {
     loading="lazy"
     decoding="async"
   >
-</div> <section id="proyectos" class="dark reveal"><div class="eyebrow">02 / Portafolio</div><h2>Distintas ideas.<br>Un mismo sello.</h2><div class="project"><div class="mock"><small>REFERENCIA CONCEPTUAL · CPD</small><strong>Consultoría<br>Pericial Digital</strong><small>INFORMÁTICA FORENSE</small></div><div><div class="eyebrow">Proyecto real · Identidad corporativa</div><h3>Consultoría Pericial Digital</h3><p>Una presencia digital profesional con una estética distinta a la nuestra.</p><a class="cta" href="https://cpdforense.com/" target="_blank" rel="noopener noreferrer">Visitar sitio ↗</a></div></div></section><section id="nosotros" class="orange reveal"><div class="eyebrow">03 / Nuestra esencia</div><h2>Somos un collage.<br>Somos ARBA.</h2><p>Creemos en la mezcla de ideas, colores y tecnología. Cada negocio tiene su propia historia y merece una web que la cuente.</p><p><strong>Estamos construyendo nuestra nueva presencia digital.</strong> Próximamente encontrarás aquí más proyectos y canales de contacto.</p></section></main><footer><strong>somos arba. digital</strong><span>Versión de desarrollo · México</span><a href="#inicio">Volver arriba ↑</a></footer><div class="brand-footer">
+</div> <section id="proyectos" class="dark reveal">   <div class="eyebrow">01 / Proyecto real</div>    <h2>Consultoría<br>Pericial Digital<span class="cpd-punto">.</span></h2>    <p class="cpd-subtitulo">     Diseño web · Identidad visual · Presencia digital   </p>    <div class="cpd-galeria">      <img class="cpd-principal"       src="./cpd-inicio.webp"       alt="Página de inicio de Consultoría Pericial Digital"       loading="lazy"       decoding="async">      <img       src="./cpd-perito.webp"       alt="Presentación profesional de Consultoría Pericial Digital"       loading="lazy"       decoding="async">      <img       src="./cpd-contacto.webp"       alt="Sección de contacto de Consultoría Pericial Digital"       loading="lazy"       decoding="async">    </div>    <div class="cpd-descripcion">     <div>       <div class="eyebrow">Ciencia · Tecnología · Evidencia</div>       <p>Una identidad digital que transmite rigor científico, profesionalismo y confianza.</p>     </div>      <a class="cta"       href="https://cpdforense.com/"       target="_blank"       rel="noopener noreferrer">       Visitar sitio web ↗     </a>   </div> </section><section id="nosotros" class="orange reveal"><div class="eyebrow">03 / Nuestra esencia</div><h2>Somos un collage.<br>Somos ARBA.</h2><p>Creemos en la mezcla de ideas, colores y tecnología. Cada negocio tiene su propia historia y merece una web que la cuente.</p><p><strong>Estamos construyendo nuestra nueva presencia digital.</strong> Próximamente encontrarás aquí más proyectos y canales de contacto.</p></section></main><footer><strong>somos arba. digital</strong><span>Versión de desarrollo · México</span><a href="#inicio">Volver arriba ↑</a></footer><div class="brand-footer">
   <img
     src="./arba-footer.webp"
     alt="Somos ARBA — Diseño, creatividad y tecnología"
