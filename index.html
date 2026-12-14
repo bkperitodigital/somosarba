@@ -606,6 +606,39 @@ header {
     opacity: .20;
   }
 }
+/* MARCO GLAM - ESTETICAS ARBA */
+
+#esteticas {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-color: #ff499d;
+  background-image: url("./arba-marco-estetica.webp");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+}
+
+#esteticas > * {
+  position: relative;
+  z-index: 1;
+}
+
+#esteticas .arba-demo {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 768px) {
+  #esteticas {
+    background-size: 100% auto;
+    background-position: center bottom;
+    padding-bottom: 55px;
+  }
+}
 </style></head><body><header><a class="logo" href="#inicio">arba. <small>DIGITAL</small></a><nav aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#nosotros">Somos ARBA</a></nav></header><div class="brand-cover">
   <img
     src="./arba-hero.webp"
