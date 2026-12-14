@@ -573,6 +573,39 @@ header {
     letter-spacing: 1px;
   }
 }
+/* AMBIENTE ESCOLAR ARBA */
+
+#escuelas {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+#escuelas::before {
+  content: "";
+  position: absolute;
+  top: 25px;
+  right: 3%;
+  width: 48%;
+  height: 280px;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .48;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 280' fill='none' stroke='%23ffffff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='rotate(-10 130 85)'%3E%3Cpath d='M25 75L130 30 235 75 130 120Z M65 93V140Q130 180 195 140V93 M225 80V145 M220 145L215 165 M225 145L230 165'/%3E%3Cpath d='M40 76L130 40 215 76' opacity='.5'/%3E%3C/g%3E%3Cpath d='M425 45L575 15 510 125 470 85 425 45Z M470 85L575 15 M470 85L465 120 490 100'/%3E%3Cpath d='M465 125C400 215 270 220 300 155S410 155 350 220 190 250 140 215' stroke-dasharray='8 12'/%3E%3Cg transform='translate(440 170) rotate(8)'%3E%3Cpath d='M0 25L65 0 135 15 75 45Z M0 25V48L75 70 135 40V15 M75 45V70 M0 50V72L75 94 135 64V42 M75 70V94 M15 35L60 49 M15 60L60 75'/%3E%3C/g%3E%3Cpath d='M300 25V65 M280 45H320 M286 31L314 59 M314 31L286 59 M50 205L60 225 82 228 65 243 69 265 50 254 30 265 34 243 18 228 40 225Z'/%3E%3C/svg%3E");
+}
+
+@media (max-width: 768px) {
+  #escuelas::before {
+    width: 65%;
+    height: 160px;
+    top: 10px;
+    right: 2%;
+    opacity: .20;
+  }
+}
 </style></head><body><header><a class="logo" href="#inicio">arba. <small>DIGITAL</small></a><nav aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#nosotros">Somos ARBA</a></nav></header><div class="brand-cover">
   <img
     src="./arba-hero.webp"
