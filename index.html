@@ -982,6 +982,53 @@ header {
   margin: 0;
   border-radius: 0;
 }
+/* PIE DE PAGINA FINAL - ARBA */
+
+footer.arba-footer-final {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  background: #101010;
+  color: #ffffff;
+  padding: 26px 6%;
+  margin: 0;
+  border-top: 1px solid #303030;
+  font-size: 13px;
+}
+
+.arba-footer-final strong {
+  font-weight: 700;
+}
+
+.arba-footer-final span {
+  color: #bcbcbc;
+}
+
+.arba-footer-final a {
+  color: #dfff38;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.arba-footer-final a:hover {
+  color: #ff369c;
+}
+
+/* PIE DE PAGINA EN CELULARES */
+
+@media (max-width: 768px) {
+  footer.arba-footer-final {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+    padding: 28px 20px;
+  }
+}
 </style></head><body><header><a class="logo" href="#inicio">arba. <small>DIGITAL</small></a><nav aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#nosotros">Somos ARBA</a></nav></header><div class="brand-cover">
   <img
     src="./arba-hero.webp"
@@ -1014,10 +1061,10 @@ header {
     loading="lazy"
     decoding="async"
   >
-</div> <section id="proyectos" class="dark reveal">   <div class="eyebrow">01 / Proyecto real</div>    <h2>Consultoría<br>Pericial Digital<span class="cpd-punto">.</span></h2>    <p class="cpd-subtitulo">     Diseño web · Identidad visual · Presencia digital   </p>    <div class="cpd-galeria">      <img class="cpd-principal"       src="./cpd-inicio.webp"       alt="Página de inicio de Consultoría Pericial Digital"       loading="lazy"       decoding="async">      <img       src="./cpd-perito.webp"       alt="Presentación profesional de Consultoría Pericial Digital"       loading="lazy"       decoding="async">      <img       src="./cpd-contacto.webp"       alt="Sección de contacto de Consultoría Pericial Digital"       loading="lazy"       decoding="async">    </div>    <div class="cpd-descripcion">     <div>       <div class="eyebrow">Ciencia · Tecnología · Evidencia</div>       <p>Una identidad digital que transmite rigor científico, profesionalismo y confianza.</p>     </div>      <a class="cta"       href="https://cpdforense.com/"       target="_blank"       rel="noopener noreferrer">       Visitar sitio web ↗     </a>   </div> </section><section id="nosotros" class="arba-esencia">   <img     src="./arba-esencia.webp"     alt="Nuestra esencia. No hacemos webs iguales porque no existen negocios iguales. Somos un estudio creativo digital que mezcla diseño, personalidad y tecnología. Somos un collage. Somos ARBA."     loading="lazy"     decoding="async"   > </section></main><footer><strong>somos arba. digital</strong><span>Versión de desarrollo · México</span><a href="#inicio">Volver arriba ↑</a></footer><div class="brand-footer">
+</div> <section id="proyectos" class="dark reveal">   <div class="eyebrow">01 / Proyecto real</div>    <h2>Consultoría<br>Pericial Digital<span class="cpd-punto">.</span></h2>    <p class="cpd-subtitulo">     Diseño web · Identidad visual · Presencia digital   </p>    <div class="cpd-galeria">      <img class="cpd-principal"       src="./cpd-inicio.webp"       alt="Página de inicio de Consultoría Pericial Digital"       loading="lazy"       decoding="async">      <img       src="./cpd-perito.webp"       alt="Presentación profesional de Consultoría Pericial Digital"       loading="lazy"       decoding="async">      <img       src="./cpd-contacto.webp"       alt="Sección de contacto de Consultoría Pericial Digital"       loading="lazy"       decoding="async">    </div>    <div class="cpd-descripcion">     <div>       <div class="eyebrow">Ciencia · Tecnología · Evidencia</div>       <p>Una identidad digital que transmite rigor científico, profesionalismo y confianza.</p>     </div>      <a class="cta"       href="https://cpdforense.com/"       target="_blank"       rel="noopener noreferrer">       Visitar sitio web ↗     </a>   </div> </section><section id="nosotros" class="arba-esencia">   <img     src="./arba-esencia.webp"     alt="Nuestra esencia. No hacemos webs iguales porque no existen negocios iguales. Somos un estudio creativo digital que mezcla diseño, personalidad y tecnología. Somos un collage. Somos ARBA."     loading="lazy"     decoding="async"   > </section></main><div class="brand-footer">
   <img
     src="./arba-footer.webp"
     alt="Somos ARBA — Diseño, creatividad y tecnología"
     loading="lazy"
   >
-</div><script>if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');observer.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));document.documentElement.classList.add('js')}</script></body></html>
+</div><footer class="arba-footer-final"><strong>© 2026 Somos ARBA.</strong><span>México · Atención nacional</span><a href="#inicio">Volver arriba ↑</a></footer><script>if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');observer.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));document.documentElement.classList.add('js')}</script></body></html>
