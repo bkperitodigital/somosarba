@@ -1769,6 +1769,85 @@ footer.arba-footer-final {
   }
 
 }
+/* ARBA - BOTONES INTERACTIVOS */
+
+#muchos-mas,
+#nosotros.arba-esencia {
+  position: relative;
+}
+
+.arba-muchos-link,
+.arba-esencia-link {
+  position: absolute;
+  display: block;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: box-shadow .25s ease;
+  z-index: 5;
+}
+
+.arba-muchos-link {
+  left: 33%;
+  top: 73.5%;
+  width: 33.5%;
+  height: 12%;
+}
+
+.arba-esencia-link {
+  left: 4%;
+  bottom: 11%;
+  width: 33%;
+  height: 12%;
+}
+
+.arba-muchos-link:hover,
+.arba-esencia-link:hover,
+.arba-muchos-link:focus-visible,
+.arba-esencia-link:focus-visible {
+  box-shadow: 0 0 0 3px #ffffff,
+              0 0 18px #d9f65b;
+}
+/* ARBA - TIPOGRAFIA DE PAQUETES */
+
+#paquetes .plan-arba h3 {
+  font-family: inherit;
+  font-size: clamp(28px, 3vw, 44px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  line-height: 1;
+  margin: 15px 0 20px;
+}
+
+#paquetes .plan-arba h3 em {
+  display: block;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.15em;
+  letter-spacing: -2px;
+  margin-top: 5px;
+}
+
+#paquetes .plan-frase {
+  font-family: inherit;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+#paquetes .plan-precio {
+  font-family: inherit;
+  font-weight: 900;
+  letter-spacing: -2.5px;
+}
+
+@media (max-width: 900px) {
+
+  #paquetes .plan-arba h3 {
+    font-size: 32px;
+  }
+
+}
 </style></head><body><header class="arba-header">
 
   <a class="logo" href="#inicio">
@@ -1857,12 +1936,21 @@ footer.arba-footer-final {
     Concepto creativo 01 / Educación — Diseño by ARBA
   </figcaption>
 </figure> </section>  <section id="esteticas" class="rubro-arba" style="background:#ff499d">   <div class="eyebrow">02 / Belleza y bienestar</div>   <h2>Estéticas y salones.</h2>   <p>Tu talento merece una presencia digital con personalidad y estilo.</p> <figure class="arba-demo">   <img     src="./arba-estetica.webp"     alt="Estética ARBA – Propuesta de diseño web para salones de belleza"     loading="lazy"     decoding="async"   >   <figcaption>     Concepto creativo 02 / Belleza y bienestar – Diseño by ARBA   </figcaption> </figure></p> </section>  <section id="tiendas" class="rubro-arba" style="background:#bda4ff">   <div class="eyebrow">03 / Comercio digital</div>   <h2>Tiendas online.</h2>   <p>Transformamos tus productos en experiencias digitales de compra.</p> <figure class="arba-demo">   <img     src="./arba-perfumeria.webp"     alt="Perfumería ARBA — Propuesta de diseño web para tiendas online"     loading="lazy"     decoding="async"   >   <figcaption>     Concepto creativo 03 / Comercio digital — Diseño by ARBA   </figcaption> </figure>  </section>  <section id="inmobiliarias" class="rubro-arba" style="background:#80e4fa">   <div class="eyebrow">04 / Espacios y propiedades</div>   <h2>Bienes raíces.</h2>   <p>Conectamos espacios extraordinarios con las personas que los buscan.</p> <figure class="arba-demo">   <img     src="./arba-inmobiliaria.webp"     alt="Inmobiliaria ARBA — Propuesta de diseño web para bienes raíces"     loading="lazy"     decoding="async"   >   <figcaption>     Concepto creativo 04 / Espacios y propiedades — Diseño by ARBA   </figcaption> </figure> </section>  <section id="restaurantes" class="rubro-arba" style="background:#ffe052">   <div class="eyebrow">05 / Gastronomía</div>   <h2>Restaurantes y cafés.</h2>   <p>Experiencias digitales que despiertan el apetito.</p>  <figure class="arba-demo">   <img     src="./arba-cafeteria.webp"     alt="Cafetería ARBA - Propuesta de diseño web para restaurantes y cafés"     loading="lazy"     decoding="async"   >   <figcaption>     Concepto creativo 05 / Gastronomía — Diseño by ARBA   </figcaption> </figure> </section>  <section id="gimnasios" class="rubro-arba" style="background:#91ead1">   <div class="eyebrow">06 / Fitness y más</div>   <h2>Gimnasios y más.</h2>   <p>Diseñamos sitios para negocios que nunca dejan de moverse.</p>  <figure class="arba-demo">   <img     src="./arba-gimnasio.webp"     alt="ARBA Fitness Club – Propuesta de diseño web para gimnasios"     loading="lazy"     decoding="async"   >   <figcaption>     Concepto creativo 06 / Fitness y más – Diseño by ARBA   </figcaption> </figure> </section>  <section id="muchos-mas" class="arba-cierre">
+
   <img
     src="./arba-muchos-mas.webp"
-    alt="Y muchos más. Lleva tu negocio a la web. Expande tu mercado. Diseño web para todo tipo de negocios."
+    alt="Y muchos más. Lleva tu negocio a la web."
     loading="lazy"
     decoding="async"
   >
+
+  <a class="arba-muchos-link"
+     href="https://wa.me/525572109273?text=Hola%20ARBA%21%20Hablemos%20de%20mi%20negocio."
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Hablemos de tu negocio">
+  </a>
+
 </section> <!-- ARBA - PAQUETES Y PRECIOS -->
 
 <section id="paquetes" class="arba-paquetes">
@@ -1909,7 +1997,7 @@ footer.arba-footer-final {
 
       </svg>
 
-      <h3>Esencial<span>.</span></h3>
+      <h3>ESENCIAL <em>despega.</em></h3>
 
       <p class="plan-frase">
         Las grandes ideas también empiezan en pequeño.
@@ -1980,7 +2068,7 @@ footer.arba-footer-final {
 
       </svg>
 
-      <h3>Impulso<span>.</span></h3>
+      <h3>IMPULSO <em>destaca.</em></h3>
 
       <p class="plan-frase">
         Tu negocio merece ser imposible de ignorar.
@@ -2051,7 +2139,7 @@ footer.arba-footer-final {
 
       </svg>
 
-      <h3>Universo<span>.</span></h3>
+      <h3>UNIVERSO <em>expándete.</em></h3>
 
       <p class="plan-frase">
         Tu negocio, abierto al mundo.
@@ -2136,7 +2224,23 @@ footer.arba-footer-final {
     loading="lazy"
     decoding="async"
   >
-</div> <section id="proyectos" class="dark reveal">   <div class="eyebrow">01 / Proyecto real</div>    <h2>Consultoría<br>Pericial Digital<span class="cpd-punto">.</span></h2>    <p class="cpd-subtitulo">     Diseño web · Identidad visual · Presencia digital   </p>    <div class="cpd-galeria">      <img class="cpd-principal"       src="./cpd-inicio.webp"       alt="Página de inicio de Consultoría Pericial Digital"       loading="lazy"       decoding="async">      <img       src="./cpd-perito.webp"       alt="Presentación profesional de Consultoría Pericial Digital"       loading="lazy"       decoding="async">      <img       src="./cpd-contacto.webp"       alt="Sección de contacto de Consultoría Pericial Digital"       loading="lazy"       decoding="async">    </div>    <div class="cpd-descripcion">     <div>       <div class="eyebrow">Ciencia · Tecnología · Evidencia</div>       <p>Una identidad digital que transmite rigor científico, profesionalismo y confianza.</p>     </div>      <a class="cta"       href="https://cpdforense.com/"       target="_blank"       rel="noopener noreferrer">       Visitar sitio web ↗     </a>   </div> </section><section id="nosotros" class="arba-esencia">   <img     src="./arba-esencia.webp"     alt="Nuestra esencia. No hacemos webs iguales porque no existen negocios iguales. Somos un estudio creativo digital que mezcla diseño, personalidad y tecnología. Somos un collage. Somos ARBA."     loading="lazy"     decoding="async"   > </section><section id="contacto" class="arba-contacto">   <img src="./arba-contacto.webp"        alt="Conectemos. Tu próxima gran idea empieza aquí. Somos ARBA."        width="1967"        height="800"        loading="lazy"        decoding="async">   <a class="arba-contacto-link"      href="mailto:hola@somosarba.com?subject=Quiero%20crear%20mi%20sitio%20web"      aria-label="Escríbenos a hola@somosarba.com">   </a> </section> </main><div class="brand-footer">
+</div> <section id="proyectos" class="dark reveal">   <div class="eyebrow">01 / Proyecto real</div>    <h2>Consultoría<br>Pericial Digital<span class="cpd-punto">.</span></h2>    <p class="cpd-subtitulo">     Diseño web · Identidad visual · Presencia digital   </p>    <div class="cpd-galeria">      <img class="cpd-principal"       src="./cpd-inicio.webp"       alt="Página de inicio de Consultoría Pericial Digital"       loading="lazy"       decoding="async">      <img       src="./cpd-perito.webp"       alt="Presentación profesional de Consultoría Pericial Digital"       loading="lazy"       decoding="async">      <img       src="./cpd-contacto.webp"       alt="Sección de contacto de Consultoría Pericial Digital"       loading="lazy"       decoding="async">    </div>    <div class="cpd-descripcion">     <div>       <div class="eyebrow">Ciencia · Tecnología · Evidencia</div>       <p>Una identidad digital que transmite rigor científico, profesionalismo y confianza.</p>     </div>      <a class="cta"       href="https://cpdforense.com/"       target="_blank"       rel="noopener noreferrer">       Visitar sitio web ↗     </a>   </div> </section><section id="nosotros" class="arba-esencia">
+
+  <img
+    src="./arba-esencia.webp"
+    alt="Nuestra esencia. Somos un collage. Somos ARBA."
+    loading="lazy"
+    decoding="async"
+  >
+
+  <a class="arba-esencia-link"
+     href="https://wa.me/525572109273?text=Hola%20ARBA%21%20Quiero%20crear%20algo%20increible%20con%20ustedes."
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Creemos algo increíble juntos">
+  </a>
+
+</section><section id="contacto" class="arba-contacto">   <img src="./arba-contacto.webp"        alt="Conectemos. Tu próxima gran idea empieza aquí. Somos ARBA."        width="1967"        height="800"        loading="lazy"        decoding="async">   <a class="arba-contacto-link"      href="mailto:hola@somosarba.com?subject=Quiero%20crear%20mi%20sitio%20web"      aria-label="Escríbenos a hola@somosarba.com">   </a> </section> </main><div class="brand-footer">
   <img
     src="./arba-footer.webp"
     alt="Somos ARBA — Diseño, creatividad y tecnología"
